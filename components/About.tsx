@@ -21,6 +21,9 @@ const About: React.FC = () => {
                 <p>
                   Currently, my focus is on building impactful tools that benefit users through various technologies.
                 </p>
+                <p>
+                  I apply machine learning to public-interest problems in Africa, with a focus on generative AI, satellite data and climate. I have placed in the top three in seven Zindi challenges since 2025, I build and review training data for frontier AI models on Datacurve's Shipd platform, and I co-founded KenyaLearn AI, an adaptive learning platform piloted in low-connectivity Kenyan schools.
+                </p>
              </div>
           </div>
 

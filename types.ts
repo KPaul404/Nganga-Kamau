@@ -26,6 +26,30 @@ export interface Award {
   link?: string;
 }
 
+export interface CompetitionResult {
+  id: string;
+  rank: string;
+  title: string;
+  year: string;
+  description: string;
+  link: string;
+}
+
+export interface Education {
+  id: string;
+  programme: string;
+  school: string;
+  period: string;
+  detail: string;
+}
+
+export interface Service {
+  id: string;
+  role: string;
+  place: string;
+  detail: string;
+}
+
 export interface Skill {
   category: string;
   items: string[];

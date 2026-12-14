@@ -15,14 +15,15 @@ const Projects: React.FC = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {PROJECTS_DATA.map((project, index) => {
-          // Logic for Bento Grid Layout for 4 items
-          // Pattern: Wide, Small, Small, Wide
+          // Logic for Bento Grid Layout for 6 items
+          // Pattern: Wide, Small, Small, Wide, Wide, Small
           // Desktop (LG - 3 cols): Row 1 [Wide(2), Small(1)], Row 2 [Small(1), Wide(2)]
           // Tablet (MD - 2 cols): Row 1 [Wide(2)], Row 2 [Small(1), Small(1)], Row 3 [Wide(2)]
           
+          const isWide = index === 0 || index === 3 || index === 4;
           let colSpanClass = "aspect-square"; // Default
           
-          if (index === 0 || index === 3) {
+          if (isWide) {
              // Wide cards
              colSpanClass = "md:col-span-2 lg:col-span-2 aspect-video"; 
           } else {
@@ -59,11 +60,11 @@ const Projects: React.FC = () => {
                       ))}
                     </div>
 
-                    <h3 className={`font-bold text-white mb-2 leading-tight ${(index === 0 || index === 3) ? 'text-3xl md:text-3xl' : 'text-2xl'}`}>
+                    <h3 className={`font-bold text-white mb-2 leading-tight ${isWide ? 'text-3xl md:text-3xl' : 'text-2xl'}`}>
                       {project.title}
                     </h3>
                     
-                    <p className={`text-gray-300 text-sm leading-relaxed line-clamp-2 mb-4 max-w-lg ${(index === 0 || index === 3) ? 'block' : 'hidden md:block'}`}>
+                    <p className={`text-gray-300 text-sm leading-relaxed line-clamp-2 mb-4 max-w-lg ${isWide ? 'block' : 'hidden md:block'}`}>
                       {project.description}
                     </p>
 

@@ -20,26 +20,31 @@ const SunburstChart: React.FC = () => {
 
   // Root name set to empty string to remove "My Expertise" from center
   const data = [
-    {"id": "root", "name": ""}, 
+    {"id": "root", "name": " "}, 
     {"id": "ai", "name": "AI & ML", "parent": "root", "color": "#f97316"}, 
     {"name": "Computer Vision", "parent": "ai", "value": 10}, 
     {"name": "Multi-Agent", "parent": "ai", "value": 8}, 
     {"name": "NLP & LLMs", "parent": "ai", "value": 9}, 
     {"name": "Video Understanding", "parent": "ai", "value": 9}, 
     {"name": "PyTorch", "parent": "ai", "value": 8}, 
+    {"name": "Fine-Tuning", "parent": "ai", "value": 8}, 
+    {"name": "OCR & Speech", "parent": "ai", "value": 7}, 
     {"id": "geo", "name": "Geospatial", "parent": "root", "color": "#22c55e"}, 
     {"name": "Remote Sensing", "parent": "geo", "value": 10}, 
     {"name": "Reservoir Sim", "parent": "geo", "value": 6}, 
     {"name": "GIS Mapping", "parent": "geo", "value": 8}, 
+    {"name": "Geo Foundation Models", "parent": "geo", "value": 8}, 
     {"id": "dev", "name": "Cloud & Data", "parent": "root", "color": "#3b82f6"}, 
     {"name": "Python", "parent": "dev", "value": 10}, 
     {"name": "SQL & NoSQL", "parent": "dev", "value": 7}, 
     {"name": "AWS / GCP", "parent": "dev", "value": 6}, 
     {"name": "Docker", "parent": "dev", "value": 5}, 
+    {"name": "TypeScript", "parent": "dev", "value": 5}, 
     {"id": "viz", "name": "Visualization", "parent": "root", "color": "#a855f7"}, 
     {"name": "Observable", "parent": "viz", "value": 9}, 
     {"name": "D3.js", "parent": "viz", "value": 7}, 
     {"name": "Tableau", "parent": "viz", "value": 6}, 
+    {"name": "Power BI", "parent": "viz", "value": 6}, 
     {"name": "Storytelling", "parent": "viz", "value": 9}
   ];
 
@@ -48,7 +53,9 @@ const SunburstChart: React.FC = () => {
 
     setOptions({
       chart: {
-        height: '100%',
+        // Fixed to the 330px container so the chart can't measure itself before the styles load
+        width: 330,
+        height: 330,
         backgroundColor: 'transparent',
         style: {
             fontFamily: 'Inter, sans-serif'

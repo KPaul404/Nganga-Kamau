@@ -27,17 +27,23 @@ const Hero: React.FC = () => {
               </h1>
               <h2 className="text-2xl md:text-3xl font-medium text-neutral-500 dark:text-neutral-400 max-w-2xl">
                 Petroleum Engineer & Data Scientist. <br />
-                <span className="text-neutral-900 dark:text-white">...</span>
+                <span className="text-neutral-900 dark:text-white">Generative AI & Geospatial Machine Learning ...</span>
               </h2>
             </div>
 
             <div className="flex flex-col items-center w-fit gap-4">
-               <div className="flex gap-3">
-                 <a href={SOCIAL_LINKS.kaggle} target="_blank" rel="noreferrer" className="px-8 py-4 bg-gray-100 dark:bg-neutral-800 text-neutral-900 dark:text-white rounded-full font-bold hover:bg-gray-200 dark:hover:bg-neutral-700 transition-colors flex items-center gap-2">
+               <div className="flex flex-wrap justify-center gap-3">
+                 <a href={SOCIAL_LINKS.kaggle} target="_blank" rel="noreferrer" className="px-4 sm:px-8 py-4 bg-gray-100 dark:bg-neutral-800 text-neutral-900 dark:text-white rounded-full font-bold hover:bg-gray-200 dark:hover:bg-neutral-700 transition-colors flex items-center gap-2">
                    Kaggle <ExternalLink size={16} />
                  </a>
-                 <a href={SOCIAL_LINKS.zindi} target="_blank" rel="noreferrer" className="px-8 py-4 bg-gray-100 dark:bg-neutral-800 text-neutral-900 dark:text-white rounded-full font-bold hover:bg-gray-200 dark:hover:bg-neutral-700 transition-colors flex items-center gap-2">
+                 <a href={SOCIAL_LINKS.zindi} target="_blank" rel="noreferrer" className="px-4 sm:px-8 py-4 bg-gray-100 dark:bg-neutral-800 text-neutral-900 dark:text-white rounded-full font-bold hover:bg-gray-200 dark:hover:bg-neutral-700 transition-colors flex items-center gap-2">
                    Zindi <ExternalLink size={16} />
+                 </a>
+                 <a href={SOCIAL_LINKS.github} target="_blank" rel="noreferrer" className="px-4 sm:px-8 py-4 bg-gray-100 dark:bg-neutral-800 text-neutral-900 dark:text-white rounded-full font-bold hover:bg-gray-200 dark:hover:bg-neutral-700 transition-colors flex items-center gap-2">
+                   GitHub <ExternalLink size={16} />
+                 </a>
+                 <a href={SOCIAL_LINKS.publication} target="_blank" rel="noreferrer" className="px-4 sm:px-8 py-4 bg-gray-100 dark:bg-neutral-800 text-neutral-900 dark:text-white rounded-full font-bold hover:bg-gray-200 dark:hover:bg-neutral-700 transition-colors flex items-center gap-2">
+                   Publication <ExternalLink size={16} />
                  </a>
                </div>
                <a href={`mailto:${SOCIAL_LINKS.email}`} className="px-8 py-4 bg-neutral-900 dark:bg-white text-white dark:text-black rounded-full font-bold hover:scale-105 transition-transform flex items-center gap-2">

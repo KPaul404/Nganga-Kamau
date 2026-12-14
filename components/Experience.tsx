@@ -5,10 +5,10 @@ import { EXPERIENCE_DATA } from '../constants';
 
 const Experience: React.FC = () => {
   return (
-    <section id="experience" className="py-8 md:py-16 bg-white dark:bg-[#0a0a0a] transition-colors duration-300">
-      <div className="container mx-auto px-6">
+    <section id="experience" className="py-8 md:py-12 bg-white dark:bg-[#111] rounded-[2.5rem] border border-neutral-200 dark:border-neutral-800 shadow-sm transition-colors duration-300">
+      <div className="px-8 md:px-12">
         <div className="mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 font-display text-neutral-900 dark:text-white">Experience</h2>
+            <h2 className="text-3xl font-bold mb-4 font-display text-neutral-900 dark:text-white">Experience</h2>
             <div className="w-full h-[1px] bg-neutral-200 dark:bg-neutral-800"></div>
         </div>
 
@@ -37,7 +37,7 @@ const Experience: React.FC = () => {
                     
                     {/* Mobile Date */}
                     <div className="md:hidden flex items-center gap-2 text-xs text-neutral-500 mb-4 font-mono">
-                        <Calendar size={12}/> {job.period}
+                        <Calendar size={12}/> {[job.period, job.location].filter(Boolean).join(', ')}
                     </div>
 
                     <ul className="space-y-2">

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Trophy, ArrowUpRight } from 'lucide-react';
-import { AWARDS_DATA } from '../constants';
+import { AWARDS_DATA, COMPETITION_RESULTS } from '../constants';
 
 const Awards: React.FC = () => {
   return (
@@ -40,6 +40,29 @@ const Awards: React.FC = () => {
                        {award.description}
                     </p>
                  </div>
+              </a>
+            ))}
+          </div>
+
+          {/* Further competition results */}
+          <h3 className="mt-10 mb-4 text-lg font-bold text-neutral-900 dark:text-white">Further Competition Results</h3>
+          <div className="grid md:grid-cols-2 gap-x-8">
+            {COMPETITION_RESULTS.map((result) => (
+              <a
+                key={result.id}
+                href={result.link}
+                target="_blank"
+                rel="noreferrer"
+                className="group flex items-start gap-4 py-4 border-t border-neutral-200 dark:border-neutral-800"
+              >
+                 <span className="w-12 shrink-0 font-bold text-orange-600 dark:text-orange-400">{result.rank}</span>
+                 <div className="flex-1">
+                    <p className="font-bold text-sm text-neutral-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">
+                      {result.title}, {result.year}
+                    </p>
+                    <p className="text-sm text-neutral-500 dark:text-neutral-400">{result.description}</p>
+                 </div>
+                 <ArrowUpRight size={16} className="mt-1 shrink-0 text-neutral-300 group-hover:text-orange-500 transition-colors" />
               </a>
             ))}
           </div>

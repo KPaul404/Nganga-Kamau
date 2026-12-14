@@ -2,8 +2,10 @@ import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
+import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Awards from './components/Awards';
+import Education from './components/Education';
 import ChatWidget from './components/ChatWidget';
 import { ThemeProvider } from './context/ThemeContext';
 
@@ -19,8 +21,10 @@ const App: React.FC = () => {
           {/* Bento Grid Layout Wrapper */}
           <div className="grid grid-cols-1 gap-6">
             <About />
+            <Experience />
             <Projects />
             <Awards />
+            <Education />
           </div>
         </main>
 
