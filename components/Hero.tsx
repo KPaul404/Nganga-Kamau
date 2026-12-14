@@ -61,7 +61,7 @@ const Hero: React.FC = () => {
         <div className="lg:col-span-4 h-[500px] lg:h-auto relative group">
            <div className="absolute inset-0 bg-white dark:bg-[#111] rounded-[2.5rem] border border-neutral-200 dark:border-neutral-800 overflow-hidden">
               <img 
-                src="https://raw.githubusercontent.com/KPaul404/new/refs/heads/main/PAUL_N_KAMAU.jpg" 
+                src="./PAUL_N_KAMAU.jpg" 
                 alt="Paul Ng'ang'a Kamau"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
