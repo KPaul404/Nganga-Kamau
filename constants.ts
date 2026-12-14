@@ -57,15 +57,13 @@ export const EDUCATION_DATA: Education[] = [
     id: "ed1",
     programme: "Data Science Programme",
     school: "Moringa School, Nairobi",
-    period: "2023 to 2024",
-    detail: "Earned an average of 82.3%, including 91.6% in advanced machine learning."
+    period: "2023 to 2024"
   },
   {
     id: "ed2",
     programme: "BSc Petroleum Engineering",
     school: "Kenyatta University",
-    period: "2014 to 2021",
-    detail: "Coursework included geostatistics and reservoir modelling."
+    period: "2014 to 2021"
   }
 ];
 

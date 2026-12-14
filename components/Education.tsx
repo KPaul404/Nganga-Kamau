@@ -18,8 +18,7 @@ const Education: React.FC = () => {
             {EDUCATION_DATA.map((item) => (
               <div key={item.id}>
                  <h3 className="font-bold text-neutral-900 dark:text-white">{item.programme}</h3>
-                 <p className="text-sm font-medium text-orange-600 dark:text-orange-400 mb-1">{item.school}, {item.period}</p>
-                 <p className="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">{item.detail}</p>
+                 <p className="text-sm font-medium text-orange-600 dark:text-orange-400">{item.school}, {item.period}</p>
               </div>
             ))}
           </div>

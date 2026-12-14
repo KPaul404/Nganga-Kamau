@@ -40,7 +40,6 @@ export interface Education {
   programme: string;
   school: string;
   period: string;
-  detail: string;
 }
 
 export interface Service {
